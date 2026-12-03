@@ -1,0 +1,551 @@
+{
+ "about": "The reference reel's 55 shots with their measured lengths. Keep the order and the lengths; replace every <...>, point the files at yours and set each trim to where the action is in your clip. Keys n and beat are notes that assemble.py ignores.",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "shots": [
+  {
+   "n": 1,
+   "beat": "Over HERO's shoulder: BUYER across a dark stone boardroom table, hands flat, a pen between them",
+   "clip": "clips/a1.mp4",
+   "trim": [
+    1.0,
+    3.48
+   ],
+   "say": "<N1>. Ready to sign?"
+  },
+  {
+   "n": 2,
+   "beat": "HERO, medium, in the signature t-shirt; city windows behind; the contract and pen in front of him",
+   "clip": "clips/a2.mp4",
+   "trim": [
+    1.0,
+    1.68
+   ],
+   "audio": false
+  },
+  {
+   "n": 3,
+   "beat": "HERO, extreme close-up, calm",
+   "clip": "clips/a3.mp4",
+   "trim": [
+    1.0,
+    1.88
+   ],
+   "say": "No."
+  },
+  {
+   "n": 4,
+   "beat": "BUYER, medium: smug, eyes closed, then he explodes",
+   "clip": "clips/a4.mp4",
+   "trim": [
+    1.0,
+    2.16
+   ],
+   "say": "Are you crazy?!"
+  },
+  {
+   "n": 5,
+   "beat": "BUYER, extreme close-up, jaw dropped, eyes wide (still, push-in)",
+   "image": "stills/a5.png",
+   "dur": 0.68,
+   "move": "in",
+   "sfx": "hit"
+  },
+  {
+   "n": 6,
+   "beat": "REWIND: eight flashes of later shots, latest first, each played backwards with a colour split. Music comes in here",
+   "rewind": true,
+   "dur": 1.64
+  },
+  {
+   "n": 7,
+   "beat": "YOUNG HERO (same hair, same t-shirt), close-up, worried, warm home light. PARENT's question is heard over his face",
+   "clip": "clips/c1.mp4",
+   "trim": [
+    1.0,
+    2.12
+   ],
+   "sound": {
+    "clip": "clips/c2.mp4",
+    "trim": [
+     0.0,
+     1.12
+    ]
+   },
+   "say": "You want <THING>?"
+  },
+  {
+   "n": 8,
+   "beat": "Two-shot in profile: PARENT bends over YOUNG HERO, who holds the old thing he wants replaced",
+   "clip": "clips/c2.mp4",
+   "trim": [
+    1.0,
+    2.24
+   ],
+   "say": "Buy it yourself!"
+  },
+  {
+   "n": 9,
+   "beat": "YOUNG HERO, medium, frowning, gripping the old thing",
+   "clip": "clips/c3.mp4",
+   "trim": [
+    1.0,
+    2.12
+   ],
+   "say": "Fine! I will!"
+  },
+  {
+   "n": 10,
+   "beat": "YOUNG HERO in his doorway, pulling the door shut",
+   "clip": "clips/c4.mp4",
+   "trim": [
+    1.0,
+    1.64
+   ],
+   "audio": true
+  },
+  {
+   "n": 11,
+   "beat": "The closed door (still, push-in). Door slam",
+   "image": "stills/c5.png",
+   "dur": 0.56,
+   "move": "in",
+   "sfx": "hit"
+  },
+  {
+   "n": 12,
+   "beat": "YOUNG HERO crosses his room to an old computer, back to camera",
+   "clip": "clips/d1.mp4",
+   "trim": [
+    1.0,
+    2.64
+   ],
+   "audio": false
+  },
+  {
+   "n": 13,
+   "beat": "The screen: the same item listed twice, cheap and dear ($20 / $40) (still, push-in)",
+   "image": "stills/d2.png",
+   "dur": 0.84,
+   "move": "in"
+  },
+  {
+   "n": 14,
+   "beat": "YOUNG HERO, close-up, lit by the screen: the idea lands",
+   "clip": "clips/d3.mp4",
+   "trim": [
+    1.0,
+    3.16
+   ],
+   "say": "Wait. I can make money from this.",
+   "sfx": {
+    "name": "ding",
+    "offset": 0.1
+   }
+  },
+  {
+   "n": 15,
+   "beat": "Insert: his hand clicks the mouse",
+   "clip": "clips/d4.mp4",
+   "trim": [
+    1.0,
+    1.52
+   ]
+  },
+  {
+   "n": 16,
+   "beat": "Insert: hands close a cardboard box",
+   "clip": "clips/d5.mp4",
+   "trim": [
+    1.0,
+    1.84
+   ]
+  },
+  {
+   "n": 17,
+   "beat": "Insert: hands tape a parcel under the desk lamp",
+   "clip": "clips/d6.mp4",
+   "trim": [
+    1.0,
+    1.64
+   ]
+  },
+  {
+   "n": 18,
+   "beat": "YOUNG HERO, close-up, proud smile (the end of clip d3)",
+   "clip": "clips/d3.mp4",
+   "trim": [
+    1.0,
+    1.88
+   ],
+   "audio": false
+  },
+  {
+   "n": 19,
+   "beat": "The mouse click again (0.2 s)",
+   "clip": "clips/d4.mp4",
+   "trim": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "n": 20,
+   "beat": "Another item into a box",
+   "clip": "clips/d5.mp4",
+   "trim": [
+    1.0,
+    1.52
+   ]
+  },
+  {
+   "n": 21,
+   "beat": "And another",
+   "clip": "clips/d5.mp4",
+   "trim": [
+    1.0,
+    1.8
+   ]
+  },
+  {
+   "n": 22,
+   "beat": "The screen: one sales window pops up (still)",
+   "image": "stills/e1.png",
+   "dur": 0.8,
+   "move": "in",
+   "sfx": "pop"
+  },
+  {
+   "n": 23,
+   "beat": "The screen: dozens of windows and red alerts (still, 0.3 s)",
+   "image": "stills/e2.png",
+   "dur": 0.28,
+   "move": "in",
+   "sfx": "pop"
+  },
+  {
+   "n": 24,
+   "beat": "YOUNG HERO buried to the chest in parcels, alert windows floating round him",
+   "clip": "clips/e3.mp4",
+   "trim": [
+    1.0,
+    2.28
+   ],
+   "say": "I can't manage"
+  },
+  {
+   "n": 25,
+   "beat": "YOUNG HERO, close-up, hands on his head; then he stops and looks up",
+   "clip": "clips/e4.mp4",
+   "trim": [
+    1.0,
+    3.04
+   ],
+   "say": "all this! <the fix, three words>."
+  },
+  {
+   "n": 26,
+   "beat": "Over his shoulder: the windows sort themselves and tick off; the company name appears",
+   "clip": "clips/f1.mp4",
+   "trim": [
+    1.0,
+    2.76
+   ],
+   "audio": false
+  },
+  {
+   "n": 27,
+   "beat": "HERO, now adult, and two co-founders at one desk in a small room, logo on the wall",
+   "clip": "clips/f2.mp4",
+   "trim": [
+    1.0,
+    1.84
+   ],
+   "audio": false
+  },
+  {
+   "n": 28,
+   "beat": "The same room from a high corner: people and boxes rush in, time-lapse blur",
+   "clip": "clips/f3.mp4",
+   "trim": [
+    1.0,
+    2.08
+   ],
+   "audio": true
+  },
+  {
+   "n": 29,
+   "beat": "A huge open office, the logo on the far wall. ALLY 1 sprints down the aisle to camera",
+   "clip": "clips/g1.mp4",
+   "trim": [
+    1.0,
+    3.4
+   ],
+   "say": "<HERO>! Someone wants to buy <COMPANY>!"
+  },
+  {
+   "n": 30,
+   "beat": "HERO, close-up at his desk, looks up",
+   "clip": "clips/g2.mp4",
+   "trim": [
+    1.0,
+    2.72
+   ],
+   "say": "For how much?"
+  },
+  {
+   "n": 31,
+   "beat": "ALLY 1 over a monitor, out of breath",
+   "clip": "clips/g3.mp4",
+   "trim": [
+    1.0,
+    2.04
+   ],
+   "say": "<N1>!"
+  },
+  {
+   "n": 32,
+   "beat": "High wide: the whole office erupts, arms up",
+   "clip": "clips/g4.mp4",
+   "trim": [
+    1.0,
+    2.0
+   ],
+   "audio": true
+  },
+  {
+   "n": 33,
+   "beat": "The empty dark glass boardroom from the cold open (still, push-in)",
+   "image": "stills/h1.png",
+   "dur": 0.56,
+   "move": "in"
+  },
+  {
+   "n": 34,
+   "beat": "BUYER stands at a wall screen that lists his plan in two lines",
+   "clip": "clips/h2.mp4",
+   "trim": [
+    1.0,
+    3.68
+   ],
+   "say": "First, we <cut 1>."
+  },
+  {
+   "n": 35,
+   "beat": "HERO, extreme close-up, jaw set (still, push-in). BUYER's line carries over",
+   "image": "stills/h3.png",
+   "dur": 1.4,
+   "move": "in",
+   "sound": {
+    "clip": "clips/h2.mp4",
+    "trim": [
+     0.0,
+     1.4
+    ]
+   },
+   "say": "Then we <cut 2>."
+  },
+  {
+   "n": 36,
+   "beat": "Past BUYER's shoulder to HERO at the table",
+   "clip": "clips/h4.mp4",
+   "trim": [
+    1.0,
+    2.12
+   ],
+   "say": "And what about <what he would lose>?"
+  },
+  {
+   "n": 37,
+   "beat": "BUYER leans back, unbothered. The end of HERO's line carries over",
+   "clip": "clips/h5.mp4",
+   "trim": [
+    1.0,
+    1.76
+   ],
+   "sound": {
+    "clip": "clips/h4.mp4",
+    "trim": [
+     0.0,
+     0.76
+    ]
+   },
+   "say": "<the last words of his question>"
+  },
+  {
+   "n": 38,
+   "beat": "Insert: HERO's fingers push the pen back across the table",
+   "clip": "clips/h6.mp4",
+   "trim": [
+    1.0,
+    1.48
+   ]
+  },
+  {
+   "n": 39,
+   "beat": "Low angle: HERO leans in, hand flat on the stone",
+   "clip": "clips/h7.mp4",
+   "trim": [
+    1.0,
+    1.92
+   ],
+   "say": "No deal."
+  },
+  {
+   "n": 40,
+   "beat": "High wide: the office, back at work (another stretch of clip g4)",
+   "clip": "clips/g4.mp4",
+   "trim": [
+    1.0,
+    1.64
+   ],
+   "audio": false
+  },
+  {
+   "n": 41,
+   "beat": "Whip blur, then ALLY 2 runs up holding an open laptop: an offer email on it",
+   "clip": "clips/i1.mp4",
+   "trim": [
+    1.0,
+    2.72
+   ],
+   "say": "<HERO>! We got another offer!",
+   "whip": true
+  },
+  {
+   "n": 42,
+   "beat": "HERO by the logo wall, arms crossed, tired of it",
+   "clip": "clips/i2.mp4",
+   "trim": [
+    1.0,
+    2.56
+   ],
+   "say": "Don't tell me. Another <N1>?"
+  },
+  {
+   "n": 43,
+   "beat": "Over HERO's shoulder: ALLY 2, grinning",
+   "clip": "clips/i3.mp4",
+   "trim": [
+    1.0,
+    2.56
+   ],
+   "say": "No. It's <BIGNAME>."
+  },
+  {
+   "n": 44,
+   "beat": "HERO, extreme close-up, eyes widen (still, push-in)",
+   "image": "stills/i4.png",
+   "dur": 1.24,
+   "move": "in",
+   "sfx": "ding"
+  },
+  {
+   "n": 45,
+   "beat": "Wide: a warm boardroom at sunset, the founders on one side, PARTNER on the other (still)",
+   "image": "stills/j1.png",
+   "dur": 0.56,
+   "move": "in"
+  },
+  {
+   "n": 46,
+   "beat": "PARTNER, relaxed, friendly",
+   "clip": "clips/j2.mp4",
+   "trim": [
+    1.0,
+    2.44
+   ],
+   "say": "So, it's a deal?"
+  },
+  {
+   "n": 47,
+   "beat": "HERO, medium, golden light, a small smile",
+   "clip": "clips/j3.mp4",
+   "trim": [
+    1.0,
+    2.6
+   ],
+   "say": "It's a deal."
+  },
+  {
+   "n": 48,
+   "beat": "Insert: a pen signs the contract; the bigger number in bold on the page",
+   "clip": "clips/j4.mp4",
+   "trim": [
+    1.0,
+    1.68
+   ]
+  },
+  {
+   "n": 49,
+   "beat": "The handshake across the table, the new logo behind",
+   "clip": "clips/j5.mp4",
+   "trim": [
+    1.0,
+    2.24
+   ],
+   "audio": false
+  },
+  {
+   "n": 50,
+   "beat": "The three founders standing under the logo, facing camera",
+   "clip": "clips/j6.mp4",
+   "trim": [
+    1.0,
+    2.24
+   ],
+   "audio": false
+  },
+  {
+   "n": 51,
+   "beat": "REAL: the proof the deal happened (the reference: the company on a Times Square billboard)",
+   "clip": "real/r1.mp4",
+   "dur": 1.48,
+   "real": true
+  },
+  {
+   "n": 52,
+   "beat": "REAL: the founder from behind, walking to a car",
+   "clip": "real/r2.mp4",
+   "dur": 1.36,
+   "real": true
+  },
+  {
+   "n": 53,
+   "beat": "REAL: first-person, stepping down to a red carpet",
+   "clip": "real/r3.mp4",
+   "dur": 1.48,
+   "real": true
+  },
+  {
+   "n": 54,
+   "beat": "REAL: a detail (a car door opening)",
+   "clip": "real/r4.mp4",
+   "dur": 1.32,
+   "real": true
+  },
+  {
+   "n": 55,
+   "beat": "REAL: the widest, best-looking one last (car and jet)",
+   "clip": "real/r5.mp4",
+   "dur": 1.6,
+   "real": true
+  }
+ ],
+ "music": {
+  "file": "audio/music.mp3",
+  "volume": 0.16,
+  "start": 5.88,
+  "swell": {
+   "at": 56.88,
+   "volume": 0.6
+  }
+ },
+ "captions": {
+  "mode": "phrases"
+ },
+ "loudness": -14
+}

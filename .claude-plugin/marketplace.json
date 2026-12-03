@@ -1,12 +1,15 @@
 {
   "name": "revana",
-  "description": "Revana: cheap AI image and video generation for Claude",
-  "owner": { "name": "Revana", "email": "hello@revana.si" },
+  "description": "Revana: free Claude skills that make finished video ads, plus cheap AI image and video generation",
+  "owner": {
+    "name": "Revana",
+    "email": "hello@revana.si"
+  },
   "plugins": [
     {
       "name": "revana",
       "source": "./",
-      "description": "Generate AI images, videos and music from Claude through one API key: 120+ models, cheapest route first, failed generations free."
+      "description": "Every free skill from revana.si/skills (drama, podcast, 3D and founder-story video ads) plus the Revana MCP server: Seedance 2.5 video, free quotes, failed generations free."
     }
   ]
 }

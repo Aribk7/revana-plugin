@@ -1,0 +1,65 @@
+{
+  "project": "kiko-example",
+  "jobs": [
+    {
+      "name": "c1",
+      "out": "clips/c1.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Photorealistic podcast studio, cinema camera, shallow depth of field, warm practical lamps, muted grade, natural skin texture. Consistent with the first frame. Dev leans into the microphone and says, half laughing: \"Okay, confession. I stopped drinking coffee after lunch.\" The speaker is Dev, a relaxed baritone male voice, quick and funny, American accent. One speaker only, clear lip sync. Static camera, slight handheld drift. Sound: close-mic podcast voice, quiet room. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f1.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    },
+    {
+      "name": "c2",
+      "out": "clips/c2.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Photorealistic podcast studio, cinema camera, shallow depth of field, warm practical lamps, muted grade, natural skin texture. Consistent with the first frame. Maya raises an eyebrow, leans into her microphone and says: \"You? Mister four espressos? What happened?\" The speaker is Maya, a bright, teasing female voice, American accent. One speaker only, clear lip sync. Static camera. Sound: close-mic podcast voice, quiet room. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f2.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    },
+    {
+      "name": "c3",
+      "out": "clips/c3.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Photorealistic podcast studio, cinema camera, shallow depth of field, warm practical lamps, muted grade, natural skin texture. Consistent with the first frame. Dev holds the can up toward the camera, label facing it, and says: \"This. Yuzu, a little fizz, no crash at four.\" The speaker is Dev, a relaxed baritone male voice, quick and funny, American accent. One speaker only, clear lip sync. Slow push in toward the can. Sound: close-mic podcast voice, a can tapping the desk. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f1.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    },
+    {
+      "name": "c4",
+      "out": "clips/c4.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Photorealistic podcast studio, cinema camera, shallow depth of field, warm practical lamps, muted grade, natural skin texture. Consistent with the first frame. Maya picks up the can, opens it with a pop, takes a sip, pauses, then says into the microphone, surprised: \"Okay. That's annoyingly good.\" The speaker is Maya, a bright, teasing female voice, American accent. One speaker only, clear lip sync. Static camera. Sound: can pop, fizz, close-mic podcast voice. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f2.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    }
+  ]
+}

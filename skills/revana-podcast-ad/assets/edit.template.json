@@ -1,0 +1,11 @@
+{
+  "size": [1080, 1920],
+  "shots": [
+    {"clip": "clips/c1.mp4", "trim": [0.3, 4.2], "say": "<A: the hook, a confession or a hot take>", "product": true, "beat": "cold open mid-conversation"},
+    {"clip": "clips/c2.mp4", "trim": [0.3, 3.4], "say": "<B: the push-back>"},
+    {"clip": "clips/c3.mp4", "trim": [0.3, 4.4], "say": "<A: what the product is, in one breath>", "product": true, "beat": "label to camera"},
+    {"clip": "clips/c4.mp4", "trim": [0.3, 4.6], "say": "<B: the grudging yes>", "product": true, "beat": "the convert"}
+  ],
+  "captions": {"mode": "subtitles"},
+  "loudness": -14
+}

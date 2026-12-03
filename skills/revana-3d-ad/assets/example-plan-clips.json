@@ -1,0 +1,50 @@
+{
+  "project": "kiko-example",
+  "jobs": [
+    {
+      "name": "c1",
+      "out": "clips/c1.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Stylized 3D animated feature-film look, soft rounded shapes, expressive faces, warm bounce light, rich colour, smooth character animation. Consistent with the first frame. Rain taps on the window. Juno sighs, lifts her head off her hand and says flatly to herself: \"Three o'clock. Again.\" The speaker is Juno, a warm, slightly husky young woman's voice, playful and dry. One speaker only, clear lip sync. Slow push in. Sound: rain on glass, office hum, a long sigh. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f1.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    },
+    {
+      "name": "c2",
+      "out": "clips/c2.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Stylized 3D animated feature-film look, soft rounded shapes, expressive faces, warm bounce light, rich colour, smooth character animation. Consistent with the first frame. Juno cracks the can open with a crisp pop and hiss, golden fizz sparkles burst up, warm yellow light washes over the grey office and her eyes go wide. She whispers, amazed: \"Oh. Oh, hello.\" The speaker is Juno, a warm, slightly husky young woman's voice, playful and dry. One speaker only, clear lip sync. Camera tilts up slightly with the sparkles. Sound: can pop, fizz, a bright magical shimmer. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f2.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    },
+    {
+      "name": "c3",
+      "out": "clips/c3.mp4",
+      "request": {
+        "model": "seedance-2.5",
+        "input": {
+          "prompt": "Stylized 3D animated feature-film look, soft rounded shapes, expressive faces, warm bounce light, rich colour, smooth character animation. Consistent with the first frame. Paper birds flutter, flowers bloom open around her. Juno takes a sip, then turns to camera holding the can by her face, label to camera, and says with a grin: \"Yuzu. Who knew.\" The speaker is Juno, a warm, slightly husky young woman's voice, playful and dry. One speaker only, clear lip sync. Gentle orbit to the right. Sound: birds fluttering, a sip, a soft happy exhale. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+          "image_url": "<uploaded frames/f3.png>",
+          "duration": 5,
+          "resolution": "480p",
+          "aspect_ratio": "9:16",
+          "audio": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "size": [1080, 1920],
+  "shots": [
+    {"clip": "clips/c1.mp4", "trim": [1.1, 5.0], "say": "Okay, confession. I stopped drinking coffee after lunch.", "product": true, "beat": "the hook"},
+    {"clip": "clips/c2.mp4", "trim": [1.0, 5.0], "say": "You? Mister four espressos? What happened?", "product": true, "beat": "the push-back"},
+    {"clip": "clips/c3.mp4", "trim": [0.3, 4.75], "say": "This. Yuzu, a little fizz, no crash at four.", "product": true, "beat": "the product in one breath"},
+    {"clip": "clips/c4.mp4", "trim": [1.4, 5.06], "say": "Okay. That's annoyingly good.", "product": true, "beat": "the grudging yes"}
+  ],
+  "captions": {"mode": "subtitles"},
+  "loudness": -14
+}

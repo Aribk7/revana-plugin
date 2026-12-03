@@ -1,0 +1,14 @@
+{
+  "project": "<project-name>",
+  "jobs": [
+    {"name": "sheet-mina", "out": "stills/sheet-mina.png",
+     "request": {"model": "nano-banana-pro", "input": {"prompt": "<character turnaround prompt from references/look.md>", "aspect_ratio": "1:1", "resolution": "2K"}}},
+    {"name": "plate-street", "out": "stills/plate-street.png",
+     "request": {"model": "nano-banana-pro", "input": {"prompt": "<place prompt>", "aspect_ratio": "16:9", "resolution": "2K"}}},
+    {"name": "f02", "out": "frames/f02.png",
+     "request": {"model": "nano-banana-pro", "input": {"prompt": "<first frame prompt>", "image_urls": ["<uploaded sheet>", "<uploaded plate>", "<uploaded product>"], "aspect_ratio": "9:16", "resolution": "2K"}}},
+    {"name": "c02", "out": "clips/c02.mp4",
+     "request": {"model": "seedance-2.5", "input": {"prompt": "<house-look line> <place light> Consistent with the first frame. <action> and says, <how>: \"<line>\" The speaker is <Name>, <voice description>. One speaker only, clear lip sync. <camera>. Sound: <room tone, effects>. No music. No on-screen text, no subtitles, no logos except the product's own label.",
+       "image_url": "<uploaded first frame>", "duration": 5, "resolution": "720p", "aspect_ratio": "9:16", "audio": true}}}
+  ]
+}

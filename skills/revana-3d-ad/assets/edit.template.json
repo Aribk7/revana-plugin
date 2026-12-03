@@ -1,0 +1,12 @@
+{
+  "size": [1080, 1920],
+  "shots": [
+    {"clip": "clips/c1.mp4", "trim": [0.6, 3.6], "say": "<line 1>", "beat": "the slump: open on the sigh, product in frame"},
+    {"clip": "clips/c2.mp4", "trim": [0.2, 1.8], "product": true, "beat": "the turn: the pop and the sparkles"},
+    {"clip": "clips/c2.mp4", "trim": [1.8, 4.2], "say": "<line 2>", "product": true, "beat": "the reaction"},
+    {"clip": "clips/c3.mp4", "trim": [0.4, 2.0], "beat": "the changed world"},
+    {"clip": "clips/c3.mp4", "trim": [2.0, 4.8], "say": "<line 3: a callback>", "product": true, "beat": "payoff, label to camera"}
+  ],
+  "captions": {"mode": "subtitles"},
+  "loudness": -14
+}

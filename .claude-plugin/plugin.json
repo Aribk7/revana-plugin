@@ -1,8 +1,8 @@
 {
   "name": "revana",
   "displayName": "Revana",
-  "version": "1.1.0",
-  "description": "Make AI videos with Seedance 2.5 from Claude through Revana: free price quotes, pay only for videos that succeed, OAuth sign-in. Revana's API also serves Veo, Kling, Nano Banana and 200+ more models.",
+  "version": "1.2.0",
+  "description": "Every free Revana skill for Claude Code in one install (Hot Mic (Podcast clip ad), Studio 3D (3D animated ad), Cliffhanger (Drama ad), Origin Story (Founder reel)) plus Seedance 2.5 video through the Revana MCP server: free price quotes, pay only for videos that succeed. Revana's API also serves Veo, Kling, Nano Banana and 200+ more models.",
   "author": {
     "name": "Revana",
     "email": "hello@revana.si",
@@ -21,7 +21,9 @@
     "gpt image",
     "nano banana",
     "text to video",
-    "api"
+    "api",
+    "claude skills",
+    "video ads"
   ],
   "privacyPolicyUrl": "https://revana.si/privacy",
   "icon": "./.claude-plugin/icon.png"

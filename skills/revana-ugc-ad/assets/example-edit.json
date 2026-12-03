@@ -1,0 +1,46 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "shots": [
+  {
+   "clip": "clips/c1.mp4",
+   "trim": [
+    0.2,
+    3.8
+   ],
+   "auto_trim": true,
+   "say": "Okay, this fixed my four p.m. crash.",
+   "product": true,
+   "beat": "the hook"
+  },
+  {
+   "clip": "clips/c2.mp4",
+   "trim": [
+    0.2,
+    3.8
+   ],
+   "auto_trim": true,
+   "say": "Yuzu, a little fizz, and no crash at four.",
+   "punch": 1.25,
+   "product": true,
+   "beat": "jump cut, the one thing"
+  },
+  {
+   "clip": "clips/c3.mp4",
+   "trim": [
+    0.2,
+    4.0
+   ],
+   "auto_trim": true,
+   "say": "Honestly? I keep a pack in my car now.",
+   "product": true,
+   "beat": "the verdict"
+  }
+ ],
+ "captions": {
+  "mode": "subtitles"
+ },
+ "loudness": -14
+}

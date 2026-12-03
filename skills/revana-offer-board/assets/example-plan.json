@@ -1,0 +1,110 @@
+{
+ "project": "kiko-offer-board",
+ "product": "KIKO yuzu soda",
+ "competitors": [],
+ "reviews": [
+  {
+   "text": "Tastes like summer and no 4pm crash. I keep a pack in my car.",
+   "by": "Maya R.",
+   "source": "example review; replace with a real one from the user's store"
+  }
+ ],
+ "jobs": [
+  {
+   "name": "a1",
+   "format": "offer",
+   "out": "out/a1-offer.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Square-on static ad, 4:5. The KIKO can large in the center on a sunny pastel yellow background with a few yuzu slices and ice. The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters. At the top in huge black letters: \"Buy 2 packs, get 1 free\". Small below it: \"This week only\". Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  },
+  {
+   "name": "a2",
+   "format": "review",
+   "out": "out/a2-review.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Static ad, 4:5, a white review card over a soft photo of the KIKO can on a picnic blanket. The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters. On the card: five yellow stars, then \"Tastes like summer and no 4pm crash. I keep a pack in my car.\", then \"Maya R.\" in small grey letters. Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  },
+  {
+   "name": "a3",
+   "format": "listicle",
+   "out": "out/a3-listicle.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Static ad, 4:5, the KIKO can on the right on a pale green background, a numbered list on the left: \"3 reasons it's in my fridge\" as the title, then \"1. Real yuzu\", \"2. Light fizz\", \"3. 40 calories\". The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters. Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  },
+  {
+   "name": "a4",
+   "format": "versus",
+   "out": "out/a4-versus.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Static ad, 4:5, split down the middle. Left, muted grey: a plain unbranded soda can with red crosses, labelled \"Regular soda\" with \"39 g sugar\". Right, bright yellow: the KIKO can with green ticks, labelled \"KIKO\" with \"6 g sugar\". The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters. Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  },
+  {
+   "name": "a5",
+   "format": "benefits",
+   "out": "out/a5-benefits.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Static ad, 4:5, the KIKO can floating at the center on a soft white background, four thin black arrows pointing to it with short labels: \"Real yuzu\", \"Light fizz\", \"40 calories\", \"No crash\". Title at the top: \"Your new 4pm can\". The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters. Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  },
+  {
+   "name": "a6",
+   "format": "problem",
+   "out": "out/a6-problem.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Static ad, 4:5, a yellow sticky note stuck on a laptop at a desk, handwritten on the note: \"4pm slump again?\". The KIKO can beside the laptop, cold. The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters. Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  }
+ ]
+}

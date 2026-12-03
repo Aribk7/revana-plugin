@@ -161,7 +161,8 @@ def auto_lines(shots_timed):
 def split_phrases(text, max_words=5, max_chars=26):
     """A spoken line as the reference reel captions it: sentence by sentence, at most five words at a time."""
     out = []
-    for sent in re.findall(r"[^.!?]+[.!?]*", text):
+    # a sentence ends at . ! ? before a capital, so "four p.m. crash" stays one phrase
+    for sent in re.split(r"(?:(?<=[.!?])|(?<=[.!?][\"'\u201d]))\s+(?=[A-Z0-9\"'\u201c])", text.strip()):
         words = sent.split()
         if not words:
             continue

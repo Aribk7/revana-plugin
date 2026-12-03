@@ -24,6 +24,10 @@ Then start a new Claude Code session. Get new skills later with `/plugin marketp
 
 ## What it adds
 
+- **Crunch** (`revana-asmr-ad`): Close-up sounds of your product. No words. https://revana.si/skills/asmr-ad
+- **Hero Shot** (`revana-product-hero`): Macro light and slow reveals, like a launch film. https://revana.si/skills/product-hero
+- **Offer Board** (`revana-offer-board`): Six static ads from one photo: offer, review, listicle, versus. https://revana.si/skills/offer-board
+- **Selfie Cam** (`revana-ugc-ad`): A real-looking customer reviews it on their phone. https://revana.si/skills/ugc-ad
 - **Hot Mic** (`revana-podcast-ad`): Two podcast hosts talk up your product, mid-show. https://revana.si/skills/podcast-ad
 - **Studio 3D** (`revana-3d-ad`): Your product as the hero of a 3D animated short. https://revana.si/skills/3d-ad
 - **Cliffhanger** (`revana-drama-ad`): Streaming-drama ads people watch to the end. https://revana.si/skills/drama-ad

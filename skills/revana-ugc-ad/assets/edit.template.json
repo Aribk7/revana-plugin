@@ -1,0 +1,10 @@
+{
+  "size": [1080, 1920],
+  "shots": [
+    {"clip": "clips/c1.mp4", "trim": [0.2, 3.8], "say": "<the hook, product in hand>", "product": true, "beat": "the hook"},
+    {"clip": "clips/c2.mp4", "trim": [0.2, 3.8], "say": "<the one thing, from the user's claim>", "punch": 1.25, "beat": "jump cut"},
+    {"clip": "clips/c3.mp4", "trim": [0.2, 4.0], "say": "<the verdict, using it>", "product": true, "beat": "the verdict"}
+  ],
+  "captions": {"mode": "subtitles"},
+  "loudness": -14
+}

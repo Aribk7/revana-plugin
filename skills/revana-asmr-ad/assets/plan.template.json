@@ -1,0 +1,10 @@
+{
+  "project": "<project-name>",
+  "jobs": [
+    {"name": "f1", "out": "frames/f1.png",
+     "request": {"model": "nano-banana-2", "input": {"prompt": "<frame look line> <the product, closed, on the set>. <product line> Vertical 9:16. No other text, no watermark.", "image_urls": ["<uploaded product photo>"], "aspect_ratio": "9:16"}}},
+    {"name": "c1", "out": "clips/c1.mp4",
+     "request": {"model": "seedance-2.5", "input": {"prompt": "<clip look line> Consistent with the first frame. <the one action, slowly>. No dialogue. Static camera, very slow push in. Sound: <the sound>, close-mic, crisp and loud, nothing else. No music. No on-screen text, no subtitles, no logos except the product's own label.",
+       "image_url": "<uploaded frames/f1.png>", "duration": 5, "resolution": "480p", "aspect_ratio": "9:16", "audio": true}}}
+  ]
+}

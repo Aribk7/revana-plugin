@@ -1,0 +1,30 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "shots": [
+  {
+   "clip": "clips/c1.mp4",
+   "trim": [
+    0.2,
+    4.8
+   ],
+   "hook": true,
+   "product": true,
+   "beat": "crack and fizz"
+  },
+  {
+   "clip": "clips/c2.mp4",
+   "trim": [
+    0.2,
+    4.8
+   ],
+   "product": true,
+   "title": "KIKO. sound on.",
+   "beat": "the pour"
+  }
+ ],
+ "captions": null,
+ "loudness": -14
+}

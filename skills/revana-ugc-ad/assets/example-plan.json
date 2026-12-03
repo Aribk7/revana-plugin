@@ -1,0 +1,64 @@
+{
+ "project": "kiko-selfie-cam",
+ "jobs": [
+  {
+   "name": "f1",
+   "out": "frames/f1.png",
+   "request": {
+    "model": "nano-banana-2",
+    "input": {
+     "prompt": "Phone front-camera selfie photo, handheld at arm's length, natural daylight from a kitchen window, real skin texture, slight wide-angle lens distortion. Lena, a 27-year-old woman with a messy dark-blonde bun, small gold hoops and an oversized sage-green sweatshirt, in her small bright kitchen, holding the can up next to her face, mid-sentence, eyebrows raised. The can is exactly the KIKO can in the reference picture: pastel yellow, a green leaf, the word KIKO in bold black letters, label facing the camera. Vertical 9:16, face in the upper-middle of the frame. No other text, no phone visible, no watermark.",
+     "image_urls": [
+      "$UPLOAD:product.png"
+     ],
+     "aspect_ratio": "9:16"
+    }
+   }
+  },
+  {
+   "name": "c1",
+   "out": "clips/c1.mp4",
+   "request": {
+    "model": "seedance-2.5",
+    "input": {
+     "prompt": "Phone front camera selfie video, handheld at arm's length, natural kitchen daylight, real skin texture, slight wide-angle distortion, a little handheld shake. Consistent with the first frame. Lena holds the can next to her face and says straight to the camera, fast and a little dramatic: \"Okay, this fixed my four p.m. crash.\" The speaker is Lena, a warm, quick female voice, casual American accent. One speaker only, clear lip sync. Handheld, the camera bobs slightly with her arm. Sound: phone-mic voice, quiet kitchen. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+     "image_url": "$UPLOAD:frames/f1.png",
+     "duration": 4,
+     "resolution": "480p",
+     "aspect_ratio": "9:16",
+     "audio": true
+    }
+   }
+  },
+  {
+   "name": "c2",
+   "out": "clips/c2.mp4",
+   "request": {
+    "model": "seedance-2.5",
+    "input": {
+     "prompt": "Phone front camera selfie video, handheld at arm's length, natural kitchen daylight, real skin texture, slight wide-angle distortion, a little handheld shake. Consistent with the first frame. Lena taps the can's label with one finger and says straight to the camera, matter-of-fact: \"Yuzu, a little fizz, and no crash at four.\" The speaker is Lena, a warm, quick female voice, casual American accent. One speaker only, clear lip sync. Handheld, the camera bobs slightly with her arm. Sound: phone-mic voice, quiet kitchen. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+     "image_url": "$UPLOAD:frames/f1.png",
+     "duration": 4,
+     "resolution": "480p",
+     "aspect_ratio": "9:16",
+     "audio": true
+    }
+   }
+  },
+  {
+   "name": "c3",
+   "out": "clips/c3.mp4",
+   "request": {
+    "model": "seedance-2.5",
+    "input": {
+     "prompt": "Phone front camera selfie video, handheld at arm's length, natural kitchen daylight, real skin texture, slight wide-angle distortion, a little handheld shake. Consistent with the first frame. Lena cracks the can open, takes a sip, nods and says straight to the camera, grinning: \"Honestly? I keep a pack in my car now.\" The speaker is Lena, a warm, quick female voice, casual American accent. One speaker only, clear lip sync. Handheld, the camera bobs slightly with her arm. Sound: can pop, fizz, phone-mic voice, quiet kitchen. No music. No on-screen text, no subtitles, no logos except the can's own label.",
+     "image_url": "$UPLOAD:frames/f1.png",
+     "duration": 4,
+     "resolution": "480p",
+     "aspect_ratio": "9:16",
+     "audio": true
+    }
+   }
+  }
+ ]
+}

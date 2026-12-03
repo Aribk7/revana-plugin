@@ -1,0 +1,10 @@
+{
+  "project": "<project-name>",
+  "jobs": [
+    {"name": "f1", "out": "frames/f1.png",
+     "request": {"model": "nano-banana-2", "input": {"prompt": "<frame look line> <creator> in <room>, holding the <product> up next to her face, mid-sentence, <expression>. <product line> Vertical 9:16, face in the upper-middle of the frame. No other text, no phone visible, no watermark.", "image_urls": ["<uploaded product photo>"], "aspect_ratio": "9:16"}}},
+    {"name": "c1", "out": "clips/c1.mp4",
+     "request": {"model": "seedance-2.5", "input": {"prompt": "<clip look line> Consistent with the first frame. <Name> <action> and says straight to the camera, <how>: \"<line>\" The speaker is <Name>, <voice>. One speaker only, clear lip sync. Handheld, the camera bobs slightly with her arm. Sound: phone-mic voice, quiet <room>. No music. No on-screen text, no subtitles, no logos except the product's own label.",
+       "image_url": "<uploaded frames/f1.png>", "duration": 4, "resolution": "480p", "aspect_ratio": "9:16", "audio": true}}}
+  ]
+}

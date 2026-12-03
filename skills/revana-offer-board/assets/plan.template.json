@@ -1,0 +1,32 @@
+{
+ "project": "<project-name>",
+ "product": "<product name>",
+ "competitors": [
+  "<a competitor name, so the checker keeps it off the pictures>"
+ ],
+ "reviews": [
+  {
+   "text": "<a real review, word for word>",
+   "by": "<first name + initial>",
+   "source": "<where it is from>"
+  }
+ ],
+ "jobs": [
+  {
+   "name": "a1",
+   "format": "offer",
+   "out": "out/a1-offer.png",
+   "request": {
+    "model": "nano-banana-pro",
+    "input": {
+     "prompt": "Static ad, 4:5. <the product, the set>. <product line from references/look.md> At the top in huge letters: \"<the offer, 9 words at most>\". Clean bold sans-serif type, spelled exactly as written, high contrast, nothing else written. No watermark.",
+     "image_urls": [
+      "<uploaded product photo>"
+     ],
+     "aspect_ratio": "4:5",
+     "resolution": "1K"
+    }
+   }
+  }
+ ]
+}

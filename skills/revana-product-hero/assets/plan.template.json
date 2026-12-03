@@ -1,0 +1,10 @@
+{
+  "project": "<project-name>",
+  "jobs": [
+    {"name": "hero", "out": "frames/hero.png",
+     "request": {"model": "nano-banana-pro", "input": {"prompt": "<still look line> The <product> stands alone in the centre, <detail>. <product line> Vertical 9:16, the <product> in the middle third. No other text, no watermark.", "image_urls": ["<uploaded product photo>"], "aspect_ratio": "9:16"}}},
+    {"name": "c1", "out": "clips/c1.mp4",
+     "request": {"model": "seedance-2.5", "input": {"prompt": "<clip look line> Consistent with the first frame. Four shots, a hard cut every 2.5 seconds: Shot 1, <macro>. Shot 2, a thin strip of light sweeps slowly across the label, left to right. Shot 3, <motion>. Shot 4, <hero turn>. <product line> No dialogue. Sound: <sound design>. No music. No on-screen text, no subtitles, no logos except the product's own label.",
+       "image_url": "<uploaded frames/hero.png>", "duration": 10, "resolution": "480p", "aspect_ratio": "9:16", "audio": true}}}
+  ]
+}

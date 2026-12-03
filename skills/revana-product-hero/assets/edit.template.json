@@ -1,0 +1,9 @@
+{
+  "size": [1080, 1920],
+  "shots": [
+    {"clip": "clips/c1.mp4", "trim": [0.0, 10.0], "hook": true, "product": true, "beat": "four beats in one clip"},
+    {"image": "frames/hero.png", "dur": 1.5, "move": "in", "title": "<brand line>", "product": true, "beat": "end card"}
+  ],
+  "captions": null,
+  "loudness": -14
+}
